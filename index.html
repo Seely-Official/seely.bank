@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seely Bank — Банк майбутнього</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;700;900&family=Onest:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════ NAV ═══════════════ -->
+  <nav id="navbar">
+    <div class="nav-logo" onclick="showPage('main')">
+      <span class="logo-mark"></span>
+      <span class="logo-text">seely<span class="logo-dot">.</span>bank</span>
+    </div>
+    <div class="nav-links" id="mainNavLinks">
+      <a onclick="scrollToSection('about')">Про нас</a>
+      <a onclick="scrollToSection('cards')">Картки</a>
+      <a onclick="scrollToSection('services')">Послуги</a>
+      <a onclick="scrollToSection('cashback')">Силю-бали</a>
+      <a onclick="scrollToSection('contact')">Контакти</a>
+    </div>
+    <div class="nav-right">
+      <div class="theme-toggle-wrap">
+        <span class="theme-toggle-icon" id="themeIcon">🌙</span>
+        <button class="theme-toggle" id="themeToggle" title="Змінити тему">
+          <span class="toggle-knob"></span>
+        </button>
+      </div>
+      <button class="btn-filled" id="navMainBtn" onclick="showPage('register')">Відкрити рахунок</button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ PAGE 1: MAIN ═══════════════ -->
+  <div id="page-main" class="page active">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg">
+        <div class="orb orb-blue"></div>
+        <div class="orb orb-pink"></div>
+        <div class="grid-lines"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge">🇺🇦 Банк для людей</div>
+        <h1 class="hero-title">
+          Фінанси,<br/>
+          <span class="gradient-text">що працюють<br/>на тебе</span>
+        </h1>
+        <p class="hero-sub">Seely Bank — сучасний цифровий банк з вигідними умовами, захистом та кешбеком у силю-балах за кожну гривню.</p>
+        <div class="hero-actions">
+          <button class="btn-hero-primary" onclick="showPage('register')">Відкрити рахунок безкоштовно</button>
+          <button class="btn-hero-ghost" onclick="scrollToSection('about')">Дізнатися більше ↓</button>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="stat-num">2.4М+</span>
+            <span class="stat-label">клієнтів</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="hero-stat">
+            <span class="stat-num">₴180B+</span>
+            <span class="stat-label">транзакцій</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="hero-stat">
+            <span class="stat-num">4.9★</span>
+            <span class="stat-label">в App Store</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="phone-mockup">
+          <div class="phone-screen">
+            <div class="phone-header">
+              <span class="phone-greeting">Привіт, Олексію 👋</span>
+              <span class="phone-notif">🔔</span>
+            </div>
+            <div class="phone-balance-label">Загальний баланс</span>
+            <div class="phone-balance">₴ 24 850<span>.00</span></div>
+            <div class="phone-card-visual">
+              <div class="mini-card blue-card">
+                <span class="mc-label">Seely Blue</span>
+                <span class="mc-num">•••• 4821</span>
+              </div>
+            </div>
+            <div class="phone-actions-row">
+              <div class="pa-btn"><span>↑</span>Надіслати</div>
+              <div class="pa-btn"><span>↓</span>Поповнити</div>
+              <div class="pa-btn"><span>$</span>Валюта</div>
+              <div class="pa-btn"><span>%</span>Депозит</div>
+            </div>
+            <div class="phone-txs">
+              <div class="phone-tx-title">Останні операції</div>
+              <div class="phone-tx"><span class="tx-icon">🛒</span><span class="tx-name">Сільпо</span><span class="tx-amt minus">−₴ 342</span></div>
+              <div class="phone-tx"><span class="tx-icon">☕</span><span class="tx-name">Starbucks</span><span class="tx-amt minus">−₴ 95</span></div>
+              <div class="phone-tx"><span class="tx-icon">💰</span><span class="tx-name">Зарплата</span><span class="tx-amt plus">+₴ 18 000</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / HISTORY -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-label" id="aboutLabel">Наша історія</div>
+        <div class="about-grid">
+          <div class="about-text">
+            <h2 class="section-title" id="aboutH">Банк, що народився у серці Слобожанщини</h2>
+            <p id="aboutP1">Seely Bank було засновано у 2015 році в Харкові групою українських підприємців та фінансистів з єдиною метою — створити банк, який справді розуміє своїх клієнтів.</p>
+            <p id="aboutP2">Назва «Seely» походить від однойменного літературного твору, написаного двома загадковими авторами. У ньому герої безкорисливо підтримують одне одного у найважчі моменти — і саме цю ідею ми взяли за серце нашого банку: бути поруч з кожним клієнтом, коли це справді важливо.</p>
+            <p id="aboutP3">Сьогодні ми є одним із найбільших цифрових банків країни, обслуговуємо понад 2.4 мільйони клієнтів і продовжуємо зростати.</p>
+          </div>
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-year">2015</div>
+              <div class="tl-content">
+                <div class="tl-title">Заснування</div>
+                <div class="tl-desc">Відкриття першого офісу в Харкові на вул. Армійській, запуск базових банківських послуг</div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-year">2017</div>
+              <div class="tl-content">
+                <div class="tl-title">Цифровий прорив</div>
+                <div class="tl-desc">Запуск мобільного додатку, 100 000 клієнтів за перший рік</div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-year">2020</div>
+              <div class="tl-content">
+                <div class="tl-title">Силю-бали</div>
+                <div class="tl-desc">Запуск унікальної програми лояльності — кешбек за кожну гривню</div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-year">2024</div>
+              <div class="tl-content">
+                <div class="tl-title">2 мільйони+</div>
+                <div class="tl-desc">Подолали позначку 2.4М клієнтів, вийшли на ринок ЄС</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon">👥</div>
+            <div class="stat-big">2 400 000+</div>
+            <div class="stat-desc">активних клієнтів</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">💳</div>
+            <div class="stat-big">3 800 000+</div>
+            <div class="stat-desc">випущених карток</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">🏦</div>
+            <div class="stat-big">180 млрд ₴</div>
+            <div class="stat-desc">оброблено транзакцій</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">⭐</div>
+            <div class="stat-big">4.9 / 5</div>
+            <div class="stat-desc">рейтинг у App Store</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARDS -->
+    <section class="section" id="cards">
+      <div class="container">
+        <div class="section-label" id="cardsLabel">Наші картки</div>
+        <h2 class="section-title centered">Картка для кожного</h2>
+        <p class="section-sub centered">Оберіть картку, що підходить вашому стилю життя</p>
+        <div class="cards-grid">
+
+          <div class="bank-card-preview blue-card-prev">
+            <div class="bcp-shine"></div>
+            <div class="bcp-top">
+              <span class="bcp-name">Seely Blue</span>
+              <span class="bcp-chip">▣</span>
+            </div>
+            <div class="bcp-number">•••• •••• •••• 0000</div>
+            <div class="bcp-bottom">
+              <span class="bcp-holder">ІМ'Я ПРІЗВИЩЕ</span>
+              <span class="bcp-pay">VISA</span>
+            </div>
+            <div class="bcp-info">
+              <h3>Seely Blue</h3>
+              <p>Базова дебетова картка. Безкоштовне обслуговування, до 1% кешбек у силю-балах.</p>
+              <ul>
+                <li>✓ Безкоштовне обслуговування</li>
+                <li>✓ Зняття готівки без комісії (до 5 разів/міс)</li>
+                <li>✓ 1 силю-бал за кожні ₴1</li>
+                <li>✓ Apple Pay / Google Pay</li>
+              </ul>
+              <button class="btn-card" onclick="showPage('register')">Отримати картку</button>
+            </div>
+          </div>
+
+          <div class="bank-card-preview dark-card-prev featured">
+            <div class="featured-badge">Популярна</div>
+            <div class="bcp-shine"></div>
+            <div class="bcp-top">
+              <span class="bcp-name">Seely Black</span>
+              <span class="bcp-chip">▣</span>
+            </div>
+            <div class="bcp-number">•••• •••• •••• 0000</div>
+            <div class="bcp-bottom">
+              <span class="bcp-holder">ІМ'Я ПРІЗВИЩЕ</span>
+              <span class="bcp-pay">Mastercard</span>
+            </div>
+            <div class="bcp-info">
+              <h3>Seely Black</h3>
+              <p>Преміальна картка для тих, хто цінує більше. Підвищений кешбек та привілеї.</p>
+              <ul>
+                <li>✓ Обслуговування ₴99/міс</li>
+                <li>✓ Необмежене зняття готівки</li>
+                <li>✓ 1 силю-бал за кожні ₴1</li>
+                <li>✓ Страхування подорожей</li>
+                <li>✓ Консьєрж-сервіс</li>
+              </ul>
+              <button class="btn-card pink" onclick="showPage('register')">Отримати картку</button>
+            </div>
+          </div>
+
+          <div class="bank-card-preview pink-card-prev">
+            <div class="bcp-shine"></div>
+            <div class="bcp-top">
+              <span class="bcp-name">Seely Kids</span>
+              <span class="bcp-chip">▣</span>
+            </div>
+            <div class="bcp-number">•••• •••• •••• 0000</div>
+            <div class="bcp-bottom">
+              <span class="bcp-holder">ІМ'Я ПРІЗВИЩЕ</span>
+              <span class="bcp-pay">VISA</span>
+            </div>
+            <div class="bcp-info">
+              <h3>Seely Kids</h3>
+              <p>Картка для дітей від 6 до 17 років. Батьки контролюють витрати через додаток.</p>
+              <ul>
+                <li>✓ Безкоштовна для дітей</li>
+                <li>✓ Контроль батьків у реальному часі</li>
+                <li>✓ 1 силю-бал за кожні ₴1</li>
+                <li>✓ Яскравий дизайн на вибір</li>
+              </ul>
+              <button class="btn-card" onclick="showPage('register')">Отримати картку</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section bg-alt" id="services">
+      <div class="container">
+        <div class="section-label">Послуги</div>
+        <h2 class="section-title centered">Все що потрібно — в одному додатку</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">💱</div>
+            <h3>Обмін валют</h3>
+            <p>Купуйте та продавайте долари, євро та інші валюти за вигідним курсом без зайвих комісій. Курс оновлюється щохвилини.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">↗️</div>
+            <h3>Перекази</h3>
+            <p>Миттєво надсилайте гроші на будь-яку картку України та за кордон. За номером телефону, карткою або IBAN.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">📈</div>
+            <h3>Депозити</h3>
+            <p>Відкривайте депозити до 18% річних у гривні. Гнучкі строки від 1 місяця до 3 років.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🏠</div>
+            <h3>Кредити</h3>
+            <p>Кредити готівкою та іпотека на вигідних умовах. Рішення за 5 хвилин прямо в додатку.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">📱</div>
+            <h3>Оплата послуг</h3>
+            <p>Комунальні платежі, мобільний зв'язок, інтернет та понад 500 інших сервісів без черг.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🔒</div>
+            <h3>Захист і безпека</h3>
+            <p>Двофакторна автентифікація, миттєве блокування картки, страхування від шахрайства.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASHBACK / СИЛЮ-БАЛИ -->
+    <section class="section cashback-section" id="cashback">
+      <div class="container">
+        <div class="cashback-inner">
+          <div class="cashback-text">
+            <div class="section-label" id="cbLabel">Програма лояльності</div>
+            <h2 class="section-title">Силю-бали —<br/><span class="gradient-text" id="cbHspan">ваша нагорода</span></h2>
+            <p id="cbP">Отримуйте силю-бали за кожну гривню, витрачену карткою Seely. Це наш спосіб подякувати вам за довіру.</p>
+            <div class="cashback-features">
+              <div class="cf-item">
+                <span class="cf-icon">🍑</span>
+                <div>
+                  <strong id="cbF1title">1 силю-бал = ₴0.01</strong>
+                  <p id="cbF1p">Конвертуйте бали у реальні гривні та витрачайте їх на будь-що</p>
+                </div>
+              </div>
+              <div class="cf-item">
+                <span class="cf-icon">🎨</span>
+                <div>
+                  <strong id="cbF2title">Ексклюзивні теми</strong>
+                  <p id="cbF2p">Купуйте унікальні дизайни для вашого кабінету та картки за бали</p>
+                </div>
+              </div>
+              <div class="cf-item">
+                <span class="cf-icon">🎁</span>
+                <div>
+                  <strong id="cbF3title">Сюрпризи від партнерів</strong>
+                  <p id="cbF3p">Знижки, подарунки та спеціальні пропозиції від наших партнерів</p>
+                  <div class="cf-partners">
+                    <span class="cf-partner">📚 Seely Library</span>
+                    <span class="cf-partner">🛍️ Seely Store</span>
+                    <span class="cf-partner">📝 NMT.duo</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button class="btn-filled" id="cbBtn" onclick="showPage('register')">Почати збирати бали</button>
+          </div>
+          <div class="cashback-visual">
+            <div class="points-card">
+              <div class="pc-top">
+                <span class="pc-logo">seely<span>.bank</span></span>
+                <span class="pc-badge">Силю-бали</span>
+              </div>
+              <div class="pc-balance">
+                <span class="pc-label">Ваші бали</span>
+                <span class="pc-amount">12 480 <span class="pc-unit">балів</span></span>
+                <span class="pc-equiv">≈ ₴ 124.80</span>
+              </div>
+              <div class="pc-progress-label">До наступного рівня</div>
+              <div class="pc-progress">
+                <div class="pc-progress-fill" style="width: 62%"></div>
+              </div>
+              <div class="pc-level">Рівень: <strong>Срібний</strong> → Золотий</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section bg-alt" id="contact">
+      <div class="container">
+        <div class="section-label" id="contactLabel">Зв'язок</div>
+        <h2 class="section-title centered" id="contactH">Ми завжди поруч</h2>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <h3>Телефон</h3>
+            <p>067 608 9601</p>
+            <span>Безкоштовно, цілодобово</span>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">💬</div>
+            <h3>Чат у додатку</h3>
+            <p>Онлайн 24/7</p>
+            <span>Відповідь за 2 хвилини</span>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">📧</div>
+            <h3>Email</h3>
+            <p>seely.org@gmail.com</p>
+            <span>Відповідь протягом 1 години</span>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <h3>Головний офіс</h3>
+            <p>Харків, вул. Армійська, 119</p>
+            <span>Пн–Пт: 9:00 – 18:00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <div class="nav-logo" style="margin-bottom:12px">
+              <span class="logo-mark"></span>
+              <span class="logo-text">seely<span class="logo-dot">.</span>bank</span>
+            </div>
+            <p>Ліцензія НБУ №2847 від 12.03.2015<br/>Член ФГВФО</p>
+          </div>
+          <div class="footer-links">
+            <div class="fl-col">
+              <strong>Продукти</strong>
+              <a href="#">Дебетові картки</a>
+              <a href="#">Депозити</a>
+              <a href="#">Кредити</a>
+            </div>
+            <div class="fl-col">
+              <strong>Компанія</strong>
+              <a href="#">Про нас</a>
+              <a href="#">Кар'єра</a>
+              <a href="#">Новини</a>
+            </div>
+            <div class="fl-col">
+              <strong>Підтримка</strong>
+              <a href="#">Допомога</a>
+              <a href="#">Безпека</a>
+              <a href="#">Умови використання</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2025 Seely Bank. Всі права захищено.</span>
+          <span>🇺🇦 Зроблено в Україні</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <!-- /page-main -->
+
+  <!-- ═══════════════ PAGE 2: REGISTER ═══════════════ -->
+  <div id="page-register" class="page">
+    <div class="register-wrapper">
+      <div class="register-left">
+        <div class="reg-left-content">
+          <h2 class="reg-title">Відкрийте рахунок за 3 хвилини</h2>
+          <p class="reg-sub">Без черг, без паперів. Тільки ви та ваш смартфон.</p>
+          <div class="reg-perks">
+            <div class="reg-perk"><span>✓</span> Безкоштовна картка</div>
+            <div class="reg-perk"><span>✓</span> Силю-бали з першої операції</div>
+            <div class="reg-perk"><span>✓</span> Захист 24/7</div>
+          </div>
+          <div class="reg-card-preview">
+            <div class="rcp-card" id="rcpCard">
+              <div class="rcp-shine"></div>
+              <div class="rcp-top">
+                <span class="rcp-bankname">seely.bank</span>
+                <span class="rcp-chip">▣</span>
+              </div>
+              <div class="rcp-number">•••• •••• •••• ••••</div>
+              <div class="rcp-bottom">
+                <span class="rcp-name" id="rcpName">ІМ'Я ПРІЗВИЩЕ</span>
+                <span class="rcp-system">VISA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="register-right">
+        <div class="reg-form-wrap">
+          <button class="back-btn" onclick="showPage('main')">← Назад</button>
+          <div class="steps-indicator">
+            <div class="step active" id="step-ind-1">1</div>
+            <div class="step-line"></div>
+            <div class="step" id="step-ind-2">2</div>
+            <div class="step-line"></div>
+            <div class="step" id="step-ind-3">3</div>
+          </div>
+
+          <!-- STEP 1 -->
+          <div class="form-step active" id="form-step-1">
+            <h3 class="form-step-title">Особисті дані</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Ім'я</label>
+                <input type="text" id="firstName" placeholder="Олексій" oninput="updateCardName()" />
+              </div>
+              <div class="form-group">
+                <label>Прізвище</label>
+                <input type="text" id="lastName" placeholder="Коваленко" oninput="updateCardName()" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Дата народження</label>
+              <input type="date" id="birthDate" />
+            </div>
+            <div class="form-group">
+              <label>Номер телефону</label>
+              <input type="tel" id="phone" placeholder="+38 0XX XXX XX XX" />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" id="email" placeholder="example@email.com" />
+            </div>
+            <button class="btn-step" onclick="goStep(2)">Продовжити →</button>
+          </div>
+
+          <!-- STEP 2 -->
+          <div class="form-step" id="form-step-2">
+            <h3 class="form-step-title">Оберіть картку</h3>
+            <div class="card-choice-grid">
+              <div class="card-choice" data-card="blue" onclick="selectCard('blue')">
+                <div class="cc-preview blue"></div>
+                <div class="cc-info">
+                  <strong>Seely Blue</strong>
+                  <span>Безкоштовна · 1 бал/₴</span>
+                </div>
+                <div class="cc-check">✓</div>
+              </div>
+              <div class="card-choice" data-card="black" onclick="selectCard('black')">
+                <div class="cc-preview black"></div>
+                <div class="cc-info">
+                  <strong>Seely Black</strong>
+                  <span>₴99/міс · 3 бали/₴</span>
+                </div>
+                <div class="cc-check">✓</div>
+              </div>
+              <div class="card-choice" data-card="kids" onclick="selectCard('kids')">
+                <div class="cc-preview kids"></div>
+                <div class="cc-info">
+                  <strong>Seely Kids</strong>
+                  <span>Безкоштовна · 2 бали/₴</span>
+                </div>
+                <div class="cc-check">✓</div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Адреса доставки картки</label>
+              <input type="text" id="address" placeholder="м. Київ, вул. Хрещатик, 1, кв. 1" />
+            </div>
+            <div class="form-group">
+              <label>ІПН (ідентифікаційний номер)</label>
+              <input type="text" id="ipn" placeholder="XXXXXXXXXX" maxlength="10" />
+            </div>
+            <div class="btn-row">
+              <button class="btn-step secondary" onclick="goStep(1)">← Назад</button>
+              <button class="btn-step" onclick="goStep(3)">Продовжити →</button>
+            </div>
+          </div>
+
+          <!-- STEP 3 -->
+          <div class="form-step" id="form-step-3">
+            <h3 class="form-step-title">Придумайте пароль</h3>
+            <div class="form-group">
+              <label>Пароль</label>
+              <input type="password" id="password" placeholder="Мінімум 8 символів" />
+            </div>
+            <div class="form-group">
+              <label>Підтвердіть пароль</label>
+              <input type="password" id="password2" placeholder="Повторіть пароль" />
+            </div>
+            <div class="form-group checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="terms" />
+                <span>Я погоджуюся з <a href="#">умовами використання</a> та <a href="#">політикою конфіденційності</a></span>
+              </label>
+            </div>
+            <div class="form-group checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="marketing" />
+                <span>Отримувати новини та пропозиції від Seely Bank</span>
+              </label>
+            </div>
+            <div class="btn-row">
+              <button class="btn-step secondary" onclick="goStep(2)">← Назад</button>
+              <button class="btn-step success" onclick="completeRegistration()">Відкрити рахунок 🎉</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- /page-register -->
+
+  <!-- ═══════════════ PAGE 3: CABINET ═══════════════ -->
+  <div id="page-cabinet" class="page">
+    <div class="cabinet-layout">
+
+      <!-- TOP TAB BAR -->
+      <div class="cab-topbar">
+        <div class="cab-tabs">
+          <a class="cab-tab active" onclick="cabSection('overview')"><span>🏠</span> Огляд</a>
+          <a class="cab-tab" onclick="cabSection('transfer')"><span>↗</span> Переказ</a>
+          <a class="cab-tab" onclick="cabSection('exchange')"><span>💱</span> Валюта</a>
+          <a class="cab-tab" onclick="cabSection('deposits')"><span>📈</span> Депозити</a>
+          <a class="cab-tab" onclick="cabSection('silyubaly')"><span>🍑</span> Силю-бали</a>
+          <a class="cab-tab" onclick="cabSection('settings')"><span>⚙</span> Налашт.</a>
+        </div>
+        <div class="cab-topbar-right">
+          <button class="btn-logout" onclick="logout()">Вийти</button>
+        </div>
+      </div>
+
+      <!-- MAIN CONTENT -->
+      <main class="cab-main">
+
+        <!-- OVERVIEW -->
+        <div class="cab-section active" id="cab-overview">
+          <div class="cab-header">
+            <div>
+              <h2>Привіт, <span id="cabUserName">Олексію</span> 👋</h2>
+              <p class="cab-date" id="cabDate"></p>
+            </div>
+            <div class="cab-points-badge" onclick="cabSection('silyubaly')">
+              <span>🍑</span> <strong id="cabPointsDisplay">12 480</strong> <span id="cabPtsLabel">силю-балів</span>
+            </div>
+          </div>
+
+          <!-- TOP ROW: card+balance LEFT, sub-accounts RIGHT -->
+          <div class="overview-top-row">
+            <!-- LEFT -->
+            <div class="overview-left">
+              <div class="overview-card-visual">
+                <div class="ov-card-wrap">
+                  <div class="ov-card skin-blue" id="ovCard">
+                    <div class="ov-card-top">
+                      <span class="ov-card-name" id="ovCardName">Seely Blue</span>
+                      <span class="ov-card-chip">▣</span>
+                    </div>
+                    <div class="ov-card-num">•••• •••• •••• 4821</div>
+                    <div class="ov-card-bot">
+                      <span class="ov-card-holder" id="ovCardHolder">ОЛЕКСІЙ КОВАЛЕНКО</span>
+                      <span class="ov-card-sys">VISA</span>
+                    </div>
+                  </div>
+                  <button class="card-edit-btn" onclick="toggleSkinPicker()" title="Змінити дизайн картки">✏️</button>
+                </div>
+                <!-- Skin picker — hidden by default -->
+                <div class="card-skin-picker" id="cardSkinPicker" style="display:none">
+                  <div class="theme-picker-label" id="cardEditLabel">Оберіть дизайн картки</div>
+                  <div class="card-skin-grid" id="cardSkinGrid">
+                    <button class="cskin-btn skin-blue active" data-skin="skin-blue" onclick="selectCardSkin(this)" title="Blue"></button>
+                    <button class="cskin-btn skin-dark" data-skin="skin-dark" onclick="selectCardSkin(this)" title="Dark"></button>
+                    <button class="cskin-btn skin-pink" data-skin="skin-pink" onclick="selectCardSkin(this)" title="Pink"></button>
+                    <button class="cskin-btn skin-gold" data-skin="skin-gold" onclick="selectCardSkin(this)" title="Gold" style="display:none"></button>
+                    <button class="cskin-btn skin-neon" data-skin="skin-neon" onclick="selectCardSkin(this)" title="Neon" style="display:none"></button>
+                    <button class="cskin-btn skin-arctic" data-skin="skin-arctic" onclick="selectCardSkin(this)" title="Arctic" style="display:none"></button>
+                    <button class="cskin-btn skin-obsidian" data-skin="skin-obsidian" onclick="selectCardSkin(this)" title="Obsidian" style="display:none"></button>
+                    <button class="cskin-btn skin-sakura" data-skin="skin-sakura" onclick="selectCardSkin(this)" title="Sakura" style="display:none"></button>
+                    <button class="cskin-btn skin-emerald" data-skin="skin-emerald" onclick="selectCardSkin(this)" title="Emerald" style="display:none"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="balance-main-card">
+                <div class="bmc-label" id="ovBalLabel">Загальний баланс</div>
+                <div class="bmc-amount">₴ <span id="mainBalance">24 850</span><span class="bmc-cents" id="balanceCents">.00</span></div>
+                <div class="bmc-card-info">
+                  <span id="cabCardType">Seely Blue</span>
+                  <span>•••• 4821</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT -->
+            <div class="overview-right">
+              <div class="bsc-item">
+                <span class="bsc-label" id="cabUSDLabel">USD рахунок</span>
+                <span class="bsc-val">$ 320.00</span>
+              </div>
+              <div class="bsc-item">
+                <span class="bsc-label" id="cabEURLabel">EUR рахунок</span>
+                <span class="bsc-val">€ 150.00</span>
+              </div>
+              <div class="bsc-item">
+                <span class="bsc-label" id="cabDepLabel">Депозит</span>
+                <span class="bsc-val">₴ 50 000</span>
+              </div>
+              <div class="bsc-item">
+                <span class="bsc-label" id="cabCbLabel">Кешбек цього місяця</span>
+                <span class="bsc-val green">+240 балів</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-actions">
+            <button class="qa-btn" onclick="cabSection('transfer')"><span>↗</span>Надіслати</button>
+            <button class="qa-btn" onclick="cabSection('transfer')"><span>↙</span>Поповнити</button>
+            <button class="qa-btn" onclick="cabSection('exchange')"><span>💱</span>Валюта</button>
+            <button class="qa-btn" onclick="cabSection('deposits')"><span>📈</span>Депозит</button>
+          </div>
+
+          <div class="transactions-block">
+            <div class="tb-header">
+              <h3 id="cabTxTitle">Останні операції</h3>
+              <button class="tb-more" id="cabTxMore">Всі операції →</button>
+            </div>
+            <div class="tx-list" id="txList"></div>
+          </div>
+        </div>
+
+        <!-- TRANSFER -->
+        <div class="cab-section" id="cab-transfer">
+          <h2 class="section-h2" id="trTitle">Переказ коштів</h2>
+          <div class="transfer-centered">
+          <div class="form-card transfer-form-card">
+            <div class="form-tabs">
+              <button class="ftab active" id="trTabPhone" onclick="transferTab(this, 'byPhone')">За номером телефону</button>
+              <button class="ftab" id="trTabCard" onclick="transferTab(this, 'byCard')">За номером картки</button>
+              <button class="ftab" id="trTabIban" onclick="transferTab(this, 'byIban')">За IBAN</button>
+            </div>
+            <div class="ftab-content active" id="tab-byPhone">
+              <div class="form-group">
+                <label id="trPhoneLabel">Номер телефону отримувача</label>
+                <input type="tel" placeholder="+38 0XX XXX XX XX" />
+              </div>
+            </div>
+            <div class="ftab-content" id="tab-byCard">
+              <div class="form-group">
+                <label id="trCardLabel">Номер картки</label>
+                <input type="text" placeholder="XXXX XXXX XXXX XXXX" maxlength="19" />
+              </div>
+            </div>
+            <div class="ftab-content" id="tab-byIban">
+              <div class="form-group">
+                <label id="trIbanLabel">IBAN</label>
+                <input type="text" placeholder="UA000000000000000000000000000" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label id="trAmtLabel">Сума переказу (₴)</label>
+              <input type="number" id="transferAmount" placeholder="0.00" min="1" />
+            </div>
+            <div class="form-group">
+              <label>Коментар (необов'язково)</label>
+              <input type="text" placeholder="За що переказ?" />
+            </div>
+            <div class="transfer-commission">
+              <span>Комісія: <strong>₴0</strong></span>
+              <span>Ви надішлете: <strong id="transferFinal">₴0</strong></span>
+            </div>
+            <button class="btn-filled wide" id="trBtn" onclick="doTransfer()">Надіслати гроші</button>
+          </div>
+          </div>
+        </div>
+
+        <!-- EXCHANGE -->
+        <div class="cab-section" id="cab-exchange">
+          <h2 class="section-h2" id="exTitle">Обмін валют</h2>
+          <div class="exchange-centered">
+            <div class="exchange-rates-grid">
+              <div class="rate-card">
+                <div class="rate-flag">🇺🇸</div>
+                <div class="rate-name">USD / UAH</div>
+                <div class="rate-buy">Купівля: <strong>41.20</strong></div>
+                <div class="rate-sell">Продаж: <strong>41.85</strong></div>
+              </div>
+              <div class="rate-card">
+                <div class="rate-flag">🇪🇺</div>
+                <div class="rate-name">EUR / UAH</div>
+                <div class="rate-buy">Купівля: <strong>44.50</strong></div>
+                <div class="rate-sell">Продаж: <strong>45.20</strong></div>
+              </div>
+              <div class="rate-card">
+                <div class="rate-flag">🇬🇧</div>
+                <div class="rate-name">GBP / UAH</div>
+                <div class="rate-buy">Купівля: <strong>52.10</strong></div>
+                <div class="rate-sell">Продаж: <strong>53.00</strong></div>
+              </div>
+              <div class="rate-card">
+                <div class="rate-flag">🇵🇱</div>
+                <div class="rate-name">PLN / UAH</div>
+                <div class="rate-buy">Купівля: <strong>10.30</strong></div>
+                <div class="rate-sell">Продаж: <strong>10.60</strong></div>
+              </div>
+            </div>
+            <div class="form-card exchange-form-card">
+              <h3>Обмін</h3>
+              <div class="exchange-form">
+                <div class="form-group">
+                  <label id="exSellLabel">Продати</label>
+                  <div class="exchange-input-row">
+                    <select id="fromCurrency">
+                      <option value="UAH">₴ UAH</option>
+                      <option value="USD">$ USD</option>
+                      <option value="EUR">€ EUR</option>
+                      <option value="GBP">£ GBP</option>
+                      <option value="PLN">zł PLN</option>
+                    </select>
+                    <input type="number" id="fromAmount" placeholder="0.00" oninput="calcExchange()" />
+                  </div>
+                </div>
+                <div class="exchange-arrow" onclick="swapCurrencies()">⇅</div>
+                <div class="form-group">
+                  <label id="exGetLabel">Отримати</label>
+                  <div class="exchange-input-row">
+                    <select id="toCurrency">
+                      <option value="USD">$ USD</option>
+                      <option value="EUR">€ EUR</option>
+                      <option value="UAH">₴ UAH</option>
+                      <option value="GBP">£ GBP</option>
+                      <option value="PLN">zł PLN</option>
+                    </select>
+                    <input type="number" id="toAmount" placeholder="0.00" readonly />
+                  </div>
+                </div>
+              </div>
+              <button class="btn-filled exchange-btn" id="exBtn" onclick="doExchange()">Обміняти</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- DEPOSITS -->
+        <div class="cab-section" id="cab-deposits">
+          <h2 class="section-h2" id="depTitle">Депозити</h2>
+          <div class="deposits-grid">
+            <div class="deposit-card">
+              <div class="dep-rate">12</div>
+              <div class="dep-name">Стандартний</div>
+              <div class="dep-period">6 місяців</div>
+              <div class="dep-min">Від ₴1 000</div>
+              <button class="btn-filled" onclick="openDeposit('Стандартний', 12)">Відкрити</button>
+            </div>
+            <div class="deposit-card featured">
+              <div class="dep-badge">Найкраща ставка</div>
+              <div class="dep-rate">18</div>
+              <div class="dep-name">Преміум</div>
+              <div class="dep-period">12 місяців</div>
+              <div class="dep-min">Від ₴10 000</div>
+              <button class="btn-filled pink" onclick="openDeposit('Преміум', 18)">Відкрити</button>
+            </div>
+            <div class="deposit-card">
+              <div class="dep-rate">7</div>
+              <div class="dep-name">До запитання</div>
+              <div class="dep-period">Будь-який строк</div>
+              <div class="dep-min">Від ₴100</div>
+              <button class="btn-filled" onclick="openDeposit('До запитання', 7)">Відкрити</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- СИЛЮ-БАЛИ -->
+        <div class="cab-section" id="cab-silyubaly">
+          <h2 class="section-h2" id="sbTitle">Силю-бали</h2>
+          <div class="points-overview">
+            <div class="po-balance">
+              <div class="po-icon">🍑</div>
+              <div>
+                <div class="po-label" id="sbYourPts">Ваші бали</div>
+                <div class="po-amount" id="pointsAmount">12 480 балів</div>
+                <div class="po-equiv" id="pointsEquiv">≈ ₴ 124.80</div>
+              </div>
+            </div>
+            <button class="btn-filled" id="sbConvBtn" onclick="convertPoints()">Конвертувати в ₴</button>
+          </div>
+
+          
+          <!-- PARTNERS -->
+          <div class="partners-section">
+            <h3 id="sbPartnersH">🤝 Партнерська програма</h3>
+            <p id="sbPartnersP">Купуйте у партнерів Seely та отримуйте втричі більше силю-балів, а також ексклюзивні знижки.</p>
+            <div class="partners-grid">
+              <div class="partner-item">
+                <span class="partner-icon">📚</span>
+                <div class="partner-info">
+                  <strong>Seely Library</strong>
+                  <span>×3 бали + знижка 10%</span>
+                </div>
+              </div>
+              <div class="partner-item">
+                <span class="partner-icon">🛍️</span>
+                <div class="partner-info">
+                  <strong>Seely Store</strong>
+                  <span>×3 бали + знижка 15%</span>
+                </div>
+              </div>
+              <div class="partner-item">
+                <span class="partner-icon">📝</span>
+                <div class="partner-info">
+                  <strong>NMT.duo</strong>
+                  <span>×3 бали + знижка 20%</span>
+                </div>
+              </div>
+              <div class="partner-item">
+                <span class="partner-icon">🚖</span>
+                <div class="partner-info">
+                  <strong>Uklon</strong>
+                  <span>×3 бали на поїздки</span>
+                </div>
+              </div>
+              <div class="partner-item">
+                <span class="partner-icon">🍕</span>
+                <div class="partner-info">
+                  <strong>Dominos Pizza</strong>
+                  <span>×3 бали + знижка 5%</span>
+                </div>
+              </div>
+              <div class="partner-item">
+                <span class="partner-icon">☕</span>
+                <div class="partner-info">
+                  <strong>Starbucks UA</strong>
+                  <span>×3 бали на всі напої</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="points-convert-section">
+            <div class="shop-tabs">
+              <button class="shop-tab active" onclick="shopTab(this,'tab-themes')">🎨 Теми кабінету</button>
+              <button class="shop-tab" onclick="shopTab(this,'tab-cards')">💳 Дизайни картки</button>
+              <button class="shop-tab" onclick="shopTab(this,'tab-history')">📋 Історія балів</button>
+            </div>
+
+            <!-- ТЕМИ -->
+            <div class="shop-tab-panel active" id="tab-themes">
+              <div class="shop-grid">
+                <div class="shop-item" id="si-Океан">
+                  <div class="si-preview theme-ocean">🌊</div>
+                  <div class="si-name">Тема «Океан»</div>
+                  <div class="si-price">🍑 500 балів</div>
+                  <button class="btn-shop" onclick="buyTheme('Океан',500,'theme')">Придбати</button>
+                </div>
+                <div class="shop-item" id="si-Захід сонця">
+                  <div class="si-preview theme-sunset">🌅</div>
+                  <div class="si-name">Тема «Захід сонця»</div>
+                  <div class="si-price">🍑 800 балів</div>
+                  <button class="btn-shop" onclick="buyTheme('Захід сонця',800,'theme')">Придбати</button>
+                </div>
+                <div class="shop-item" id="si-Ліс">
+                  <div class="si-preview theme-forest">🌿</div>
+                  <div class="si-name">Тема «Ліс»</div>
+                  <div class="si-price">🍑 600 балів</div>
+                  <button class="btn-shop" onclick="buyTheme('Ліс',600,'theme')">Придбати</button>
+                </div>
+                <div class="shop-item" id="si-Космос">
+                  <div class="si-preview theme-space">🚀</div>
+                  <div class="si-name">Тема «Космос»</div>
+                  <div class="si-price">🍑 1 000 балів</div>
+                  <button class="btn-shop" onclick="buyTheme('Космос',1000,'theme')">Придбати</button>
+                </div>
+                <div class="shop-item" id="si-Вишня">
+                  <div class="si-preview theme-cherry">🌸</div>
+                  <div class="si-name">Тема «Вишня»</div>
+                  <div class="si-price">🍑 700 балів</div>
+                  <button class="btn-shop" onclick="buyTheme('Вишня',700,'theme')">Придбати</button>
+                </div>
+                <div class="shop-item" id="si-Пісок">
+                  <div class="si-preview theme-sand">🏜️</div>
+                  <div class="si-name">Тема «Пісок»</div>
+                  <div class="si-price">🍑 450 балів</div>
+                  <button class="btn-shop" onclick="buyTheme('Пісок',450,'theme')">Придбати</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- КАРТКИ -->
+            <div class="shop-tab-panel" id="tab-cards">
+              <div class="shop-grid">
+                <div class="shop-item" id="si-Золота картка">
+                  <div class="si-preview card-gold">✨</div>
+                  <div class="si-name">Золота картка</div>
+                  <div class="si-price">🍑 2 000 балів</div>
+                  <button class="btn-shop" onclick="buyTheme('Золота картка',2000,'card','skin-gold')">Придбати</button>
+                </div>
+                <div class="shop-item" id="si-Неонова картка">
+                  <div class="si-preview card-neon">💜</div>
+                  <div class="si-name">Неонова картка</div>
+                  <div class="si-price">🍑 1 500 балів</div>
+                  <button class="btn-shop" onclick="buyTheme('Неонова картка',1500,'card','skin-neon')">Придбати</button>
+                </div>
+                <div class="shop-item" id="si-Арктика">
+                  <div class="si-preview card-arctic">🧊</div>
+                  <div class="si-name">Картка «Арктика»</div>
+                  <div class="si-price">🍑 1 200 балів</div>
+                  <button class="btn-shop" onclick="buyTheme('Арктика',1200,'card','skin-arctic')">Придбати</button>
+                </div>
+                <div class="shop-item" id="si-Обсидіан">
+                  <div class="si-preview card-obsidian">🖤</div>
+                  <div class="si-name">Картка «Обсидіан»</div>
+                  <div class="si-price">🍑 1 800 балів</div>
+                  <button class="btn-shop" onclick="buyTheme('Обсидіан',1800,'card','skin-obsidian')">Придбати</button>
+                </div>
+                <div class="shop-item" id="si-Сакура">
+                  <div class="si-preview card-sakura">🌸</div>
+                  <div class="si-name">Картка «Сакура»</div>
+                  <div class="si-price">🍑 1 300 балів</div>
+                  <button class="btn-shop" onclick="buyTheme('Сакура',1300,'card','skin-sakura')">Придбати</button>
+                </div>
+                <div class="shop-item" id="si-Смарагд">
+                  <div class="si-preview card-emerald">💚</div>
+                  <div class="si-name">Картка «Смарагд»</div>
+                  <div class="si-price">🍑 1 600 балів</div>
+                  <button class="btn-shop" onclick="buyTheme('Смарагд',1600,'card','skin-emerald')">Придбати</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- HISTORY -->
+            <div class="shop-tab-panel" id="tab-history">
+              <div class="points-history">
+                <div class="ph-list" id="phList"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SETTINGS -->
+        <div class="cab-section" id="cab-settings">
+          <h2 class="section-h2">Налаштування</h2>
+          <div class="settings-grid">
+            <div class="settings-card">
+              <h3 id="setProfileTitle">Профіль</h3>
+              <div class="form-group">
+                <label id="setFnLabel">Ім'я</label>
+                <input type="text" id="settingsFirstName" value="" />
+              </div>
+              <div class="form-group">
+                <label id="setLnLabel">Прізвище</label>
+                <input type="text" id="settingsLastName" value="" />
+              </div>
+              <div class="form-group">
+                <label id="setEmailLabel">Email</label>
+                <input type="email" id="settingsEmail" value="" />
+              </div>
+              <button class="btn-filled" id="setSaveBtn" onclick="saveProfile()">Зберегти</button>
+            </div>
+            <div class="settings-card">
+              <h3 id="setSecTitle">Безпека</h3>
+              <div class="form-group">
+                <label id="setOldPwLabel">Поточний пароль</label>
+                <input type="password" id="settingsOldPass" placeholder="••••••••" />
+              </div>
+              <div class="form-group">
+                <label id="setNewPwLabel">Новий пароль</label>
+                <input type="password" id="settingsNewPass" placeholder="••••••••" />
+              </div>
+              <div class="form-group">
+                <label id="setConfPwLabel">Підтвердіть новий пароль</label>
+                <input type="password" id="settingsNewPass2" placeholder="••••••••" />
+              </div>
+              <button class="btn-filled" id="setChangePwBtn" onclick="changePassword()">Змінити пароль</button>
+            </div>
+            <div class="settings-card">
+              <h3 id="setAppTitle">Зовнішній вигляд</h3>
+              <div class="theme-toggle-row">
+                <span id="themeSettingsLabel">Темна тема</span>
+                <div class="theme-toggle-wrap">
+                  <span class="theme-toggle-icon" id="themeIcon3">🌙</span>
+                  <button class="theme-toggle" id="themeToggle3">
+                    <span class="toggle-knob"></span>
+                  </button>
+                </div>
+              </div>
+              <button class="special-themes-toggle" id="specialThemesBtn" onclick="toggleSpecialThemes()">
+                <span id="specialThemesBtn">✨ Особливі теми</span>
+                <span class="st-arrow">▼</span>
+              </button>
+              <div class="special-themes-list" id="specialThemesList">
+                <div style="font-size:13px; color:var(--text3); padding: 8px 4px;" id="noThemesMsg">Придбайте особливі теми у розділі «Силю-бали», щоб побачити їх тут!</div>
+              </div>
+              <div class="form-group" style="margin-top:16px">
+                <label id="setLangLabel">Мова</label>
+                <select id="langSelect" onchange="setLanguage(this.value)">
+                  <option value="uk">Українська</option>
+                  <option value="en">English 🚧 в розробці</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </div>
+  <!-- /page-cabinet -->
+
+  <!-- TOAST -->
+  <div id="toast" class="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
